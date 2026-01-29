@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Planner & Scheduler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Schedule</h1>
+            <p id="current-date"></p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="What needs to be done?">
+            <input type="datetime-local" id="dateInput">
+            <button onclick="newElement()" class="addBtn">Add Task</button>
+        </div>
+
+        <ul id="myUL">
+            </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
